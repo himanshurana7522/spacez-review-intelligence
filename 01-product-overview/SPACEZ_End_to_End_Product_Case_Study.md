@@ -1,110 +1,85 @@
-**SPACEZ**
+# SPACEZ — End-to-End Product Management Case Study
 
-**FROM FRAGMENTED GUEST FEEDBACK TO ACCOUNTABLE ACTION**
+**From fragmented guest feedback to accountable operational action**  
+Portfolio case study · Prepared by Himanshu Rana
 
-End-to-End Product Management Case Study | Portfolio Project
+- [Full Product Requirements Document](../07-product-requirements/SPACEZ_PRD.md)
+- [Google Docs working PRD](https://docs.google.com/document/d/19C62ecmFeeSKNcjTYmBBh975fP6HcVpuhzMske9p0DM/edit)
+- [Caretaker IQ prototype](https://caretake-hub.lovable.app/)
 
-[Live Caretaker IQ Prototype](https://caretake-hub.lovable.app/)
+## Executive summary
+SPACEZ Review Intelligence is an AI-assisted hospitality product concept for turning guest reviews into accountable operational action. It combines review signals from Airbnb, Booking.com and Google, separates mixed feedback into distinct issues and positive signals, explains likely causes, recommends an owner and supports follow-through.
 
-# Executive Summary
+The product is designed for Operations, Business / Portfolio and Caretakers. The prototype focuses on Caretaker IQ because the caretaker-reporting premise creates a significant fairness risk. Hosting a booking does not make a caretaker responsible for every problem mentioned in its review.
 
-SPACEZ Review Intelligence explores how a multi-property hospitality operator can turn guest reviews into operational decisions. The product moves beyond review aggregation: it extracts distinct issue and positive signals, explains likely causes, recommends the stakeholder with control and supports action tracking.
+## 1. Problem and opportunity
+Guest feedback is fragmented across platforms, ratings use different scales, and teams may have to manually interpret reviews, identify recurring issues, decide who can act and follow up on fixes. A review may contain multiple unrelated signals, yet a single sentiment score cannot tell teams what happened or who can influence it.
 
-The product concept serves Operations, Business and Caretakers. The working prototype focuses on Caretaker IQ because the caretaker-reporting assumption carries a meaningful fairness risk: the person who hosted a booking is not necessarily responsible for every problem mentioned in its review.
+**Opportunity:** turn each review into evidence-linked issue and positive-signal records, route each issue to a stakeholder with relevant control, and measure whether the resulting action is completed and verified.
 
-# 1. The problem
+## 2. Stakeholder value proposition
 
-Guest reviews arrive across Airbnb, Booking.com and Google. Without a common interpretation and ownership workflow, teams must manually consolidate feedback, identify patterns, decide who can act and follow up on fixes. The product opportunity is the review-to-action gap.
-
-# 2. Product direction
-
-| Stakeholder | What the product provides | Decision / action |
+| Stakeholder | Product output | Decision / action |
 |---|---|---|
-| Operations | Recurring issue clusters, severity, evidence and owner candidate. | Investigate maintenance, housekeeping and service failures; assign and verify fixes. |
-| Business | Normalised property performance, rating trends and reputation drivers. | Review listing, pricing, policy, investment and portfolio decisions. |
-| Caretakers | Controllable service feedback, positive recognition and coaching. | Improve check-in, communication and responsiveness; challenge incorrect attribution. |
+| Operations | Issue queue, evidence, severity, recurrence and owner recommendation | Investigate, assign, fix and verify service/property issues |
+| Business / Portfolio | Normalised property performance and reputation drivers | Decide on pricing, listing, policy, investment and portfolio interventions |
+| Caretakers | Eligible guest-facing feedback, positive recognition and fair coaching | Improve controllable hosting behaviours and challenge incorrect attribution |
 
-# 3. Why Caretaker IQ is the prototype wedge
+## 3. Core workflow
+Review capture → source and property validation → rating normalisation → issue/positive-signal extraction → multi-issue splitting → cause, controllability, severity and confidence assessment → explainable owner recommendation → human confirmation/correction → action tracking → verified resolution → recurrence analysis.
 
-The prototype pressure-tests whether caretakers should receive reports based on reviews from bookings they hosted. That rule is risky because reviews can describe Wi-Fi, listing photos, road access, occupancy policy, housekeeping vendors or property maintenance. Caretakers should receive feedback only where their responsibility and ability to influence the issue are verified.
+## 4. Why Caretaker IQ first?
+The prototype pressure-tests whether caretakers should receive reports based on reviews for bookings they hosted. A booking link is not evidence of responsibility. Pool maintenance, heating, Wi-Fi, housekeeping vendors, listing accuracy, occupancy policy and road access may sit with Operations, infrastructure, Business, vendors or external parties.
 
-# 4. End-to-end intelligence workflow
+The recommended rule is to route by evidence and controllability. Unclear cases go to Operations triage or human review; they should not default to an individual caretaker.
 
-1. Review received and source metadata retained.
-2. Platform rating normalised to a common five-point scale.
-3. Sentiment, themes, issue spans and positive signals extracted.
-4. Mixed reviews split into separate issue-level signals.
-5. Likely cause, severity, controllability and confidence assessed.
-6. Owner recommendation generated with evidence and explanation.
-7. Stakeholder confirms or corrects the recommendation.
-8. Action, status and resolution evidence recorded.
-9. Recurrence and outcome monitored.
+## 5. Dataset evidence
+The supplied assessment workbook contains 46 synthetic-but-realistic reviews: Airbnb (18), Booking.com (14) and Google (14). The approximate overall mean after normalising ratings to /5 is 3.47/5. This is a small assessment sample, not verified live business performance.
 
-# 5. Dataset evidence
+| Property | Reviews | Mean normalised rating | Observed sample signal |
+|---|---:|---:|---|
+| Hilltop Haven | 7 | 2.68 | Listing accuracy, Wi-Fi and occupancy-policy concerns |
+| Vineyard Villa | 7 | 2.79 | Cleanliness / housekeeping recurrence |
+| Misty Estate | 7 | 3.36 | Mixed feedback; investigate issue-level drivers |
+| Cliffside Retreat | 6 | 3.54 | Heating complaints |
+| Coorg Canopy | 5 | 3.55 | Check-in pattern needs workload/process context |
+| Serenity Villa | 7 | 4.09 | Pool cleanliness recurrence despite higher mean |
+| Backwater Bungalow | 7 | 4.32 | No reviews at or below 3/5 in this sample |
 
-The workbook contains 46 synthetic-but-realistic reviews: Airbnb 18, Booking.com 14, Google 14. Mean normalised rating across the sample is 3.47/5.
+Booking.com uses a /10 scale while Airbnb and Google use /5. Normalisation formula: (raw rating ÷ source maximum) × 5. Preserve the raw value and scale.
 
-| Platform | Reviews | Mean /5 |
-|---|---:|---:|
-| Airbnb | 18 | 3.39 |
-| Booking.com | 14 | 3.54 |
-| Google | 14 | 3.50 |
+## 6. Product management methods applied
+Problem framing; opportunity statements; JTBD; AEIOU; proto-personas; empathy maps; journey mapping; Five P's probing; competitive landscape; SWOT; RICE; MoSCoW; product requirements; user stories; Given–When–Then acceptance criteria; information architecture; AI workflow and classification; confidence and severity policy; responsible AI; North Star; KPI tree; AARRR; HEART; experimentation; roadmap and release gates.
 
-| Lowest-rated properties | Reviews | Mean /5 |
-|---|---:|---:|
-| Hilltop Haven | 7 | 2.68 |
-| Vineyard Villa | 7 | 2.79 |
-| Misty Estate | 7 | 3.36 |
+## 7. Prototype scope and limits
+The Lovable prototype demonstrates:
+- **Review Feed:** recent reviews with source, property, rating and text.
+- **Caretaker Dashboard:** assigned properties, displayed metrics, positive feedback and recurring complaints.
+- **AI Analysis:** sentiment, issue category, severity, assigned owner, explanation and suggested actions.
 
-Hilltop Haven's low average is driven by multiple categories including listing accuracy, Wi-Fi and occupancy policy. Vineyard Villa's low average is more concentrated around arrival cleanliness. This shows why the average rating alone is not a diagnosis.
+The visible dashboard values are prototype values, not verified operating KPIs. The prototype does not establish live OTA ingestion, model quality, persistent workflow state, production permissions or measured impact. The Re-run interaction requires a live walkthrough.
 
-# 6. Product management work
+## 8. Product decisions
+1. Ownership follows controllability, not booking association.
+2. Mixed reviews are split into distinct issue records.
+3. Raw ratings and source scales are retained alongside normalised ratings.
+4. Evidence spans are required for extracted issues and routing.
+5. Low-confidence and people-impacting recommendations require human review.
+6. Positive feedback is retained; the system is not a negative-only tracker.
+7. Verified issue resolution is more meaningful than summaries generated.
 
-- Problem framing, opportunity statement and product hypotheses.
-- AEIOU desk analysis, proto-empathy maps, proto-personas and JTBD.
-- Research plan, Five P's probing guide, interview questions and service blueprint.
-- Direct competitor and indirect substitute analysis.
-- SWOT, positioning and product principles.
-- Opportunity backlog, RICE, pain scoring, impact–effort and MoSCoW.
-- PRD, user stories, functional requirements, acceptance criteria and non-functional requirements.
-- AI workflow, 4D framework, AI feature classification, confidence policy and responsible AI.
-- User flows, information architecture and prototype-to-requirement gap.
-- North Star, KPI tree, AARRR, HEART, experiments and evaluation plan.
-- Roadmap, release gates, operating model and decision log.
+## 9. Success measurement
+North Star candidate: **Verified Actionable Issue Resolution Rate**.
 
-# 7. Prototype scope
+Supporting measures: issue extraction precision/recall; multi-issue splitting accuracy; evidence support rate; correct owner rate; false caretaker attribution rate; owner override rate; time to first action; verified resolution rate; repeat issue rate; stakeholder trust.
 
-The supplied prototype shows Review Feed, Caretaker Dashboard and AI Analysis. It displays review context, sentiment, issue category, severity, assigned owner, explanation, routing reasons and recommended action. Dashboard metrics and re-run backend behaviour require validation before production claims.
+## 10. Validation and delivery recommendation
+1. Validate the responsibility matrix with Operations and caretakers.
+2. Create a human-labelled benchmark for issue extraction, splitting, evidence and owner routing.
+3. Run the system in shadow mode before automated assignments.
+4. Test whether users understand and can challenge recommendations.
+5. Verify the action workflow and resolution evidence.
+6. Expand from Caretaker IQ to Operations and Business only after quality and trust gates pass.
 
-[Open the Caretaker IQ prototype](https://caretake-hub.lovable.app/)
-
-# 8. Key product decisions
-
-| Decision | Reason |
-|---|---|
-| Route by issue and controllability, not booking association. | Prevents unfair attribution and separates multiple causes. |
-| Normalise ratings before comparison. | Booking.com /10 differs from Airbnb and Google /5. |
-| Treat low confidence as triage. | Avoids false certainty and harmful assignment. |
-| Preserve positive feedback. | Recognises service behaviours and prevents negative-only reporting. |
-| Measure verified resolution, not summaries generated. | Connects product usage to operational outcomes. |
-
-# 9. Success measurement
-
-North Star candidate: Verified Actionable Issue Resolution Rate. Supporting measures include issue extraction precision/recall, correct owner rate, false caretaker attribution rate, evidence support rate, time to first action, verified resolution rate, repeat issue rate and stakeholder trust.
-
-# 10. Risks and validation priorities
-
-- Validate the responsibility matrix with Operations and caretakers.
-- Build a human-labelled benchmark and test issue extraction, splitting and owner routing.
-- Verify dashboard metric formulas and reporting windows.
-- Test the actual Lovable analysis and re-run behaviour in a live walkthrough.
-- Pilot in shadow mode before automated assignments or individual feedback reporting.
-- Measure whether actions are completed and whether the same issue recurs.
-
-# 11. Final recommendation
-
-Build the shared intelligence foundation first, with Caretaker IQ as the prototype wedge. Prove that the product can interpret review text, split issues, explain its routing and protect people from out-of-scope attribution. Then extend into Operations action tracking and Business portfolio diagnosis.
-
-# Source and evidence integrity
-
-The product brief and supplied review workbook are the source basis. The workbook is synthetic-but-realistic; no real customer interviews, production deployment, live integrations or measured business outcomes are claimed. Loom content is intentionally excluded.
+## Source and evidence integrity
+The assignment brief, supplied workbook and visible prototype form the evidence base. The workbook is synthetic-but-realistic. Personas and research findings are hypotheses unless validated. No real stakeholder interviews, production deployment, live integrations or measured business outcomes are claimed.
