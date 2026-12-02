@@ -2,7 +2,7 @@
 
 **From fragmented guest feedback to accountable operational action.**
 
-[**Open Caretaker IQ Prototype**](https://caretake-hub.lovable.app/) · [**Review Dataset Folder**](13-source-data/) · [**Product Requirements Document**](07-product-requirements/SPACEZ_Review_Intelligence_PRD_v1.docx) · [**End-to-End Product Case Study**](01-product-overview/SPACEZ_End_to_End_Product_Case_Study.docx)
+[**Open Caretaker IQ Prototype**](https://caretake-hub.lovable.app/) · [**Review Dataset Folder**](13-source-data/) · [**Product Requirements Document**](07-product-requirements/SPACEZ_Review_Intelligence_PRD_v1.docx) · [**End-to-End Product Case Study**](01-product-overview/SPACEZ_End_to_End_Product_Case_Study.md)
 
 ---
 
