@@ -1,8 +1,9 @@
 # Prototype Screens
 
-This folder is reserved for the three supplied prototype screenshots:
-- Review Feed
-- Caretaker Dashboard
-- AI Analysis
+The three supplied prototype screenshots are stored separately from the PRD as compressed JPEG assets:
 
-Screenshots document visible interface behaviour only; they do not establish backend implementation or production integrations. They are kept separate from the PRD.
+- `01-review-feed.jpg`
+- `02-caretaker-dashboard.jpg`
+- `03-ai-analysis.jpg`
+
+They document visible prototype UI only; they do not establish backend implementation or production integrations.
