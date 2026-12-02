@@ -1,6 +1,6 @@
 # Product Requirements Document
 
-The complete Word PRD is supplied in the [SPACEZ PM Portfolio v3 package](https://sandbox:/mnt/data/SPACEZ_PM_Portfolio_v3.zip) for review and upload. The repository's full requirements document is being kept as a separate product artefact, not mixed into the README.
+The complete Word PRD is maintained as a separate product artefact and will be added here after the document review. It is not mixed into the repository README.
 
 ## Scope
 
